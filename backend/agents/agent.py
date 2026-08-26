@@ -11,11 +11,10 @@ class Agent:
         self.role = role
         self.players = players
         self.personality = personality
-
+        
+        # eventually we want episodic memory and a trust/suspixion basedd soccial_model
         self.memory = EpisodicMemory()
-
         self.social = SocialModel(players)
     
     def remember(self, text):
         self.memory.add(text)
-
