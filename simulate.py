@@ -21,7 +21,7 @@ agents = {
 
 # Temporary Scaffolding to seed some suspicion
 # To be removed when social model becomes event driven
-agents["A"].social.increase_suspicion("A", 0.2)
+agents["A"].social.increase_suspicion("D", 0.2)
 agents["B"].social.increase_suspicion("D", 0.2)
 agents["C"].social.increase_suspicion("E", 0.2)
 agents["D"].social.increase_suspicion("A", 0.2)
@@ -53,6 +53,8 @@ while True:
             )
         )
 
+    # To Be Added : LLM -> after discusstion suspition/Trust/memory Update -> SAG -> Loop -> Voting
+
     print("\n--- Voting ---")
     votes = {}
     for name, agent in agents.items():
@@ -75,6 +77,7 @@ while True:
     
     # Finding Moast Voted Plyer
     vote_counts = Counter(votes.values())
+    # What if Two layers have same votes -> no Elemination and next round
     eliminated = vote_counts.most_common(1)[0][0]
     state.eliminate(eliminated)
 

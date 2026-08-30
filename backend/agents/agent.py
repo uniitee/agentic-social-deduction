@@ -10,7 +10,8 @@ class Agent:
         self.name = name
         self.role = role
         self.players = players
-        self.personality = personality
+        # Lets see if we add DTS or just make a default personality
+        self.personality = personality 
         
         # eventually we want episodic memory and a trust/suspixion basedd soccial_model
         self.memory = EpisodicMemory()

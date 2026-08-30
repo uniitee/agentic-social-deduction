@@ -1,6 +1,6 @@
 class EpisodicMemory:
     def __init__(self):
-        self.events = []
+        self.events: List[str] = []
 
     def add(self, event: str):
         self.events.append(event)

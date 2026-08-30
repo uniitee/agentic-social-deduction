@@ -5,6 +5,7 @@ from backend.environment.events import Event
 # Ensures That the Agents do not decide when the game is over
 class GameState:
     def __init__(self,players: List[str]):
+        # if we are making multiple rounds or just one single time bounded round
         self.round = 1
         self.alive = set(players)
         self.disscussion: List[str] = []

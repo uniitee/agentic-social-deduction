@@ -1,5 +1,4 @@
 # this is for the hidden information
-
 ROLES = {
     "A" : "villager",
     "B" : "villager",
